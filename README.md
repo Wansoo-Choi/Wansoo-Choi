@@ -1,4 +1,10 @@
-## Hi there 👋
+## Wansoo Choi
+
+I am an undergraduate student at Seoul National University.
+
+- Major: Physics and Astronomy
+- Double major: Mathematics
+- Email: choiws0624@snu.ac.kr
 
 <!--
 **Wansoo-Choi/Wansoo-Choi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
