@@ -1,6 +1,6 @@
 ## Wansoo Choi
 
-I am an incoming M.S. student in mathematics at Seoul National University.
+I am an M.S. student in mathematics at Seoul National University.
 
 - Major: Mathematics
 - Email: choiws0624@snu.ac.kr
